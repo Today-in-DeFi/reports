@@ -762,14 +762,14 @@
 <td style="text-align: right;">8</td>
 <td style="text-align: right;">14</td>
 <td style="text-align: right;">15</td>
-<td style="text-align: right;">15</td>
+<td style="text-align: right;">17</td>
 </tr>
 <tr>
 <td>Avg impressions per tweet</td>
 <td style="text-align: right;">2,178</td>
 <td style="text-align: right;">810</td>
 <td style="text-align: right;">986</td>
-<td style="text-align: right;"><strong>1,735</strong> (1,193 without Derive)</td>
+<td style="text-align: right;"><strong>1,620</strong> (1,138 without Derive)</td>
 </tr>
 <tr>
 <td>URL clicks</td>
@@ -823,7 +823,7 @@
 <tbody>
 <tr>
 <td>Mon Nov 30</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">2,175</td>
 <td>1 / 9</td>
 </tr>
@@ -871,7 +871,14 @@
 <li><strong>A named source beats an abstract claim.</strong> "Cloudflare and Justin Drake say…" got 2.3× the impressions of "AI changed the math…" for the same story.</li>
 <li><strong>Thursday had the most tweets (5) but the lowest reach per tweet,</strong> and two of the tweets got 0 URL clicks. Fewer, stronger tweets per letter still applies.</li>
 <li><strong>Weekends are still dead:</strong> 146–755 impressions with no posts.</li>
-<li><strong>Monday's 9 unfollows</strong> came on the only day with one tweet; it's worth checking whether a specific post caused them.</li>
+<li><strong>Monday's 9 unfollows can't be traced to one tweet.</strong> X reports unfollows per day, not per post. Monday had 3 tweets:<ul>
+<li>09:40 TW: "Everyone's watching crypto fall…" (Friday Guide follow-up), 887 views</li>
+<li>21:00 TW: "USD1 depegged by 6%, and WLFI claimed…", 845 views</li>
+<li>22:00 TW: "BNB Chain has unveiled a new L1 for AI agents…", 658 views</li>
+<li>None drew negative replies, and like rates were normal. The only reply was a memecoin promo from @bsc_daily.</li>
+<li><strong>Mondays have the most unfollows of any weekday:</strong> 5.3 on average since September, against 2.3–4.5 on other days. Oct 19 had 11 and Oct 26 had 9. That points to a weekly pattern after the silent weekend rather than one post. Posting once on the weekend would test this.</li>
+</ul>
+</li>
 </ul>
 </section>
 <section class="section ">
@@ -1022,6 +1029,7 @@
 </ul>
 </li>
 <li><strong>Growth API rows end in <code>[api]</code>.</strong> If the growth sources CSV for this period is imported later, delete them first (<code>DELETE FROM subscription_growth_sources WHERE source LIKE '% [api]'</code>) to avoid double counting.</li>
+<li><strong>The X content export missed both Monday LWID tweets</strong> (21:00 and 22:00 TW). They were added from the X profile: 845 and 658 views.</li>
 <li><strong>No @safetyth1rd data after July,</strong> so the Derive tweet boost is unconfirmed.</li>
 <li><strong>Dashboard open rates use a delivered-based denominator (~4,850),</strong> not the ~5,600 "sent". This matches past audits.</li>
 <li><strong>Not available:</strong><ul>

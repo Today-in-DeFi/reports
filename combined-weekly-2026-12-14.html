@@ -842,6 +842,89 @@
 <li><strong>Thursday again had the most tweets (5) and the least reach per tweet.</strong></li>
 </ul>
 </section>
+<section class="section subscribers">
+<h2>Website traffic (www.todayindefi.com, GA4)</h2>
+
+<p>New this week: GA4 is connected through the service account (<code>ga_traffic.py</code>). It covers the main site, not the Substack newsletter (news.todayindefi.com).</p>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th style="text-align: right;">Sessions</th>
+<th style="text-align: right;">Engaged sessions</th>
+<th style="text-align: right;">Engaged %</th>
+<th style="text-align: right;">Avg duration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nov 16–22</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">14%</td>
+<td style="text-align: right;">25s</td>
+</tr>
+<tr>
+<td>Nov 23–29</td>
+<td style="text-align: right;">118</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">16%</td>
+<td style="text-align: right;">16s</td>
+</tr>
+<tr>
+<td>Nov 30–Dec 6</td>
+<td style="text-align: right;">242</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">23s</td>
+</tr>
+<tr>
+<td><strong>Dec 7–13</strong></td>
+<td style="text-align: right;"><strong>348</strong></td>
+<td style="text-align: right;"><strong>28</strong></td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">8s</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th style="text-align: right;">Sessions</th>
+<th style="text-align: right;">Engaged</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direct</td>
+<td style="text-align: right;">324</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>X (t.co)</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;"><strong>7</strong></td>
+</tr>
+<tr>
+<td>Substack</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Google</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Sessions almost quadrupled in 4 weeks, but real visitors didn't.</strong> Engaged sessions only went from 13 to 28, and average duration fell from 25s to 8s.</li>
+<li><strong>Most of the growth is bot traffic.</strong> 324 of the 348 sessions were Direct, and the Saturday spike (83 sessions) was mostly Singapore with 1 page per session and 1 engaged visit. Treat <strong>~28 engaged sessions a week</strong> as the real number.</li>
+<li><strong>X is the only outside source sending real visitors</strong> (7 engaged sessions).</li>
+<li><strong>Top pages are the home page (103 views) and old LWID archive posts</strong> (/lwid/july27, Yield Basis, Sky, TermMax). Some of those archive views are likely crawlers too.</li>
+</ul>
+</section>
 <section class="section ">
 <h2>Cross-channel insights</h2>
 
@@ -960,7 +1043,7 @@
 </li>
 <li>X content exports Dec 8–14 and Dec 1–14, plus overview (imported).</li>
 <li>The three Monday-evening LWID tweets (Dec 7, 20:00/21:00/22:00 TW) were <strong>missing from both X exports</strong>. Views were read from the X profile and added by hand (<code>data_source = 'x_profile_manual'</code>, no engagement breakdown).</li>
-<li><strong>Missing:</strong> the Daily Website Tracker sheet still ends on May 26, so there's no website section.</li>
+<li>GA4 for www.todayindefi.com (property 447539164), via the service account with <code>ga_traffic.py</code>. It replaces the Daily Website Tracker sheet, which stopped on May 26.</li>
 </ul>
 <p><strong>Caveat on issue age:</strong> this week's issues were 3–7 days old when read. Each is compared with last week's same-type issue <strong>at the same age</strong>, using the Dec 7 snapshot.</p>
 <p><strong>Data notes</strong></p>
@@ -977,10 +1060,9 @@
 <li><strong>Letter types assigned</strong> to the Dec 7–11 posts.</li>
 <li><strong>X exports drop the Monday-evening LWID tweets two weeks running,</strong> even in the 14-day export. The three tweets were added from the profile with views only (3,742 / 677 / 1,983).</li>
 <li><strong>Growth API rows end in <code>[api]</code>.</strong> Delete them before importing a growth sources CSV for the same dates.</li>
-<li><strong>Not available:</strong> the Daily Website Tracker (last row May 26).</li>
 </ul>
 </section>
-  <footer class="footer">Prepared Dec 14 from the Substack export, Substack dashboard API (opens, clicks, links, list size, paid, signups by source) and X analytics exports &middot; Period: Dec 7&ndash;13, 2026</footer>
+  <footer class="footer">Prepared Dec 14 from the Substack export, Substack dashboard API (opens, clicks, links, list size, paid, signups by source) and X analytics exports and GA4 &middot; Period: Dec 7&ndash;13, 2026</footer>
 </main>
 </body>
 </html>
